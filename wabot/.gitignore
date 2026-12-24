@@ -1,0 +1,12 @@
+target/
+dist/
+config.env
+persona.txt
+*.db*
+history.json
+bot.lock
+bot.log
+linked
+LINK-*
+STOPPED.txt
+PAUSE

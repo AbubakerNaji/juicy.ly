@@ -1,0 +1,22 @@
+[package]
+name = "wabot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anthropic = "0.1"
+whatsapp-rust = "0.9"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "time", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+
+[dev-dependencies]
+anthropic = { version = "0.1", features = ["test-util"] }
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
