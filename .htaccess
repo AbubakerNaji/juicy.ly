@@ -1,0 +1,13 @@
+RewriteEngine On
+
+# Always use https://juicy.ly (leaves mail and certificate checks alone)
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTP_HOST} ^www\.juicy\.ly$ [NC]
+RewriteRule ^ https://juicy.ly%{REQUEST_URI} [R=301,L]
+
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTP_HOST} ^juicy\.ly$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://juicy.ly%{REQUEST_URI} [R=301,L]
+
+Options -Indexes

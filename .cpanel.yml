@@ -3,3 +3,4 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home4/juicyly/public_html
     - /bin/cp -R index.html style.css img $DEPLOYPATH/
+    - /bin/cp -b .htaccess $DEPLOYPATH/
