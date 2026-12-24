@@ -45,7 +45,7 @@ h1 { font-size: clamp(1.9rem, 3.2vw, 3.25rem); color: var(--orange); }
   display: inline-flex; align-items: center; gap: .75rem; padding: .35em 1.2em; min-height: 3.2em;
   border-radius: .5rem; background: #fff; color: #000; font-weight: 700; text-decoration: none;
 }
-.presto img { width: auto; height: 2.4rem; }
+.presto img { width: auto; height: 2.6rem; }
 .presto:hover { background: #ffe9d6; }
 
 /* Smoked brisket */
